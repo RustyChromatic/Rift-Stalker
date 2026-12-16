@@ -55,9 +55,9 @@
       "attachments": [
         {
           "id": "69580fe6990cb9fff39f0a98",
+          "agentType": null,
           "aiSummary": null,
           "bytes": 4372589,
-          "creationMethod": null,
           "date": "2026-01-02T18:35:18.973Z",
           "edgeColor": "#6d4b45",
           "idMember": "5c258d998c34ec43bbcc0ba9",
@@ -168,9 +168,9 @@
       "attachments": [
         {
           "id": "69581004b2068793edc850f6",
+          "agentType": null,
           "aiSummary": null,
           "bytes": 451822,
-          "creationMethod": null,
           "date": "2026-01-02T18:35:48.365Z",
           "edgeColor": "#3c424d",
           "idMember": "5c258d998c34ec43bbcc0ba9",
@@ -252,9 +252,9 @@
       "attachments": [
         {
           "id": "695810483f133591234372ce",
+          "agentType": null,
           "aiSummary": null,
           "bytes": 372596,
-          "creationMethod": null,
           "date": "2026-01-02T18:36:56.498Z",
           "edgeColor": "#33343c",
           "idMember": "5c258d998c34ec43bbcc0ba9",
@@ -355,9 +355,9 @@
       "attachments": [
         {
           "id": "69700f16bbdbbdb5eae842f8",
+          "agentType": null,
           "aiSummary": null,
           "bytes": 223741,
-          "creationMethod": null,
           "date": "2026-01-20T23:26:14.080Z",
           "edgeColor": "#1c1c2c",
           "idMember": "5c258d998c34ec43bbcc0ba9",
@@ -437,9 +437,9 @@
         },
         {
           "id": "69700f1af8941d3273567498",
+          "agentType": null,
           "aiSummary": null,
           "bytes": 207550,
-          "creationMethod": null,
           "date": "2026-01-20T23:26:18.739Z",
           "edgeColor": "#1e1f29",
           "idMember": "5c258d998c34ec43bbcc0ba9",
@@ -531,9 +531,9 @@
       "attachments": [
         {
           "id": "695811fdae0ffdec92d7d72d",
+          "agentType": null,
           "aiSummary": null,
           "bytes": 169171,
-          "creationMethod": null,
           "date": "2026-01-02T18:44:13.561Z",
           "edgeColor": "#38382d",
           "idMember": "5c258d998c34ec43bbcc0ba9",
@@ -613,9 +613,9 @@
         },
         {
           "id": "69581204385dfd40a70f007a",
+          "agentType": null,
           "aiSummary": null,
           "bytes": 93533,
-          "creationMethod": null,
           "date": "2026-01-02T18:44:20.592Z",
           "edgeColor": "#e0dfdf",
           "idMember": "5c258d998c34ec43bbcc0ba9",
@@ -698,9 +698,9 @@
       "attachments": [
         {
           "id": "695812472772082d09cbf371",
+          "agentType": null,
           "aiSummary": null,
           "bytes": 1625792,
-          "creationMethod": null,
           "date": "2026-01-02T18:45:27.281Z",
           "edgeColor": "#3c3c3c",
           "idMember": "5c258d998c34ec43bbcc0ba9",
@@ -780,9 +780,9 @@
         },
         {
           "id": "6958124e3ddf6a6addc1379b",
+          "agentType": null,
           "aiSummary": null,
           "bytes": 2009716,
-          "creationMethod": null,
           "date": "2026-01-02T18:45:34.827Z",
           "edgeColor": "#3c3c3c",
           "idMember": "5c258d998c34ec43bbcc0ba9",
@@ -883,9 +883,9 @@
       "attachments": [
         {
           "id": "69600befa6357dd0c44b57d1",
+          "agentType": null,
           "aiSummary": null,
           "bytes": 4120665,
-          "creationMethod": null,
           "date": "2026-01-08T19:56:31.503Z",
           "edgeColor": "#180a06",
           "idMember": "5c258d998c34ec43bbcc0ba9",
@@ -986,9 +986,9 @@
       "attachments": [
         {
           "id": "69600c2bf96f17825607b935",
+          "agentType": null,
           "aiSummary": null,
           "bytes": 369130,
-          "creationMethod": null,
           "date": "2026-01-08T19:57:31.447Z",
           "edgeColor": "#2c1c24",
           "idMember": "5c258d998c34ec43bbcc0ba9",
@@ -1089,9 +1089,9 @@
       "attachments": [
         {
           "id": "69600cd32e77d195a4287ff6",
+          "agentType": null,
           "aiSummary": null,
           "bytes": 278705,
-          "creationMethod": null,
           "date": "2026-01-08T20:00:19.238Z",
           "edgeColor": "#bbb6b4",
           "idMember": "5c258d998c34ec43bbcc0ba9",
@@ -1192,9 +1192,9 @@
       "attachments": [
         {
           "id": "69600d0435e895a09edb9d6a",
+          "agentType": null,
           "aiSummary": null,
           "bytes": 345430,
-          "creationMethod": null,
           "date": "2026-01-08T20:01:08.689Z",
           "edgeColor": "#bcb7b4",
           "idMember": "5c258d998c34ec43bbcc0ba9",
@@ -1295,9 +1295,9 @@
       "attachments": [
         {
           "id": "69600d2d501054579369495a",
+          "agentType": null,
           "aiSummary": null,
           "bytes": 1333704,
-          "creationMethod": null,
           "date": "2026-01-08T20:01:49.436Z",
           "edgeColor": "#0a0817",
           "idMember": "5c258d998c34ec43bbcc0ba9",
@@ -1398,9 +1398,9 @@
       "attachments": [
         {
           "id": "69600d5142ba62a3d38fe3af",
+          "agentType": null,
           "aiSummary": null,
           "bytes": 336785,
-          "creationMethod": null,
           "date": "2026-01-08T20:02:25.250Z",
           "edgeColor": "#141413",
           "idMember": "5c258d998c34ec43bbcc0ba9",
@@ -1501,9 +1501,9 @@
       "attachments": [
         {
           "id": "69600daa8de87833a020ee82",
+          "agentType": null,
           "aiSummary": null,
           "bytes": 291436,
-          "creationMethod": null,
           "date": "2026-01-08T20:03:54.002Z",
           "edgeColor": "#040404",
           "idMember": "5c258d998c34ec43bbcc0ba9",
@@ -1604,9 +1604,9 @@
       "attachments": [
         {
           "id": "69600dcb8f1e8faa741d1efb",
+          "agentType": null,
           "aiSummary": null,
           "bytes": 429631,
-          "creationMethod": null,
           "date": "2026-01-08T20:04:27.121Z",
           "edgeColor": "#a2a2a4",
           "idMember": "5c258d998c34ec43bbcc0ba9",
@@ -1698,9 +1698,9 @@
       "attachments": [
         {
           "id": "69600df1aadcb37df0375e7a",
+          "agentType": null,
           "aiSummary": null,
           "bytes": 272988,
-          "creationMethod": null,
           "date": "2026-01-08T20:05:05.526Z",
           "edgeColor": "#34353e",
           "idMember": "5c258d998c34ec43bbcc0ba9",
@@ -1783,9 +1783,9 @@
       "attachments": [
         {
           "id": "69600e1425f9a1e5a8f26cc9",
+          "agentType": null,
           "aiSummary": null,
           "bytes": 373217,
-          "creationMethod": null,
           "date": "2026-01-08T20:05:40.049Z",
           "edgeColor": "#242c2c",
           "idMember": "5c258d998c34ec43bbcc0ba9",
@@ -1886,9 +1886,9 @@
       "attachments": [
         {
           "id": "69600c6e3290fbf397f2f943",
+          "agentType": null,
           "aiSummary": null,
           "bytes": 563392,
-          "creationMethod": null,
           "date": "2026-01-08T19:58:38.809Z",
           "edgeColor": "#440404",
           "idMember": "5c258d998c34ec43bbcc0ba9",
@@ -1989,9 +1989,9 @@
       "attachments": [
         {
           "id": "69600e937d63364610c45916",
+          "agentType": null,
           "aiSummary": null,
           "bytes": 384491,
-          "creationMethod": null,
           "date": "2026-01-08T20:07:47.410Z",
           "edgeColor": "#404c61",
           "idMember": "5c258d998c34ec43bbcc0ba9",
@@ -2083,9 +2083,9 @@
       "attachments": [
         {
           "id": "69600ec538d86c8ee285b4f1",
+          "agentType": null,
           "aiSummary": null,
           "bytes": 513632,
-          "creationMethod": null,
           "date": "2026-01-08T20:08:37.557Z",
           "edgeColor": "#2c2c34",
           "idMember": "5c258d998c34ec43bbcc0ba9",
@@ -2165,9 +2165,9 @@
         },
         {
           "id": "69600eda994fee27295b93ce",
+          "agentType": null,
           "aiSummary": null,
           "bytes": 506526,
-          "creationMethod": null,
           "date": "2026-01-08T20:08:58.205Z",
           "edgeColor": "#2a2c34",
           "idMember": "5c258d998c34ec43bbcc0ba9",
@@ -2259,9 +2259,9 @@
       "attachments": [
         {
           "id": "69600f54c57184aae7d3450c",
+          "agentType": null,
           "aiSummary": null,
           "bytes": 303826,
-          "creationMethod": null,
           "date": "2026-01-08T20:11:00.673Z",
           "edgeColor": "#c4bab4",
           "idMember": "5c258d998c34ec43bbcc0ba9",
@@ -2672,5 +2672,5 @@
     "desc": "",
     "url": "https://trello.com/b/vAEgNLL5/tds-workshop-public"
   },
-  "lastCheck": "2026-12-15T16:07:53.837Z"
+  "lastCheck": "2026-12-16T07:41:58.564Z"
 }
